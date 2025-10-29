@@ -1,6 +1,6 @@
 # MicroApply 🚀
 
-Welcome to **MicroApply**! A basic demonstration of microservices built with Spring Boot. This project showcases the fundamental principles of microservice architecture but is not a fully-fledged application. 💼
+Welcome to **MicroApply**! A demonstration of microservices built with Spring Boot, designed for creating and managing job applications. This project showcases the fundamental principles of microservice architecture but is not a fully-fledged application. 💼
 
 ## ✨ Features
 
